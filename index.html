@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="password.png" type="png">
+    <link rel="stylesheet" href="style.css">
+    <title>Password Generator</title>
+</head>
+<body>  
+    <div class="container">
+
+        <h1>password generator</h1>
+
+        <input type="number" name="length" id="stringLength" placeholder="Enter a length from 8-64" min="8" max="64"><br><br>
+
+        <div class="checkbox-container">
+
+            <div class="checkbox-item">
+                <input type="checkbox" name="check" id="upperCb" class="checkbox">
+                <label for="upperCb">Uppercase</label>
+            </div>
+
+            <div class="checkbox-item">
+                <input type="checkbox" name="check" id="lowerCb" class="checkbox">
+                <label for="lowerCb">Lowercase</label>
+            </div>
+
+            <div class="checkbox-item">
+                <input type="checkbox" name="check" id="numbersCb" class="checkbox">
+                <label for="numbersCb">Numbers</label>
+            </div>
+
+            <div class="checkbox-item">
+                <input type="checkbox" name="check" id="symbolsCb" class="checkbox">
+                <label for="symbolsCb">Symbols</label>
+            </div>
+
+        </div> <br>
+        <button onclick="generatePassword(
+            stringLength, 
+            upperCb, 
+            lowerCb, 
+            numbersCb, 
+            symbolsCb)">
+            Generate!</button> <br><br>
+
+        <div id="stringDisplay"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

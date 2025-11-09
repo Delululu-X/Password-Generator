@@ -1,0 +1,118 @@
+:root {
+    --vanilla: #f2f3aeff;
+    --indian-red: #eb5160ff;
+    --chocolate-cosmos: #5a2328ff;
+    --rosy-brown: #b7999cff;
+    --gunmetal: #22333bff;
+}
+
+body {
+    background-color: var(--vanilla);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+    background-color: var(--chocolate-cosmos);
+    max-width: 375px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-weight: bolder;
+    font-style: italic;
+    color: color-mix(in srgb, var(--rosy-brown) 60%, var(--indian-red) 30%);
+}
+
+#stringLength {
+    border: none;
+    border-radius: 10px;
+    border-bottom: 2px dotted;
+    width: 167px;
+    padding: 5px;
+    color: var(--vanilla);
+    background-color: var(--gunmetal);
+}
+
+#stringLength:focus {
+    border-bottom: 2.5px dashed;
+}
+
+.checkbox-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    background-color: var(--gunmetal);
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.checkbox {
+    opacity: 0;
+}
+
+.checkbox + label {
+    position: relative;
+    padding-left: 20px;
+    cursor: pointer;
+    display: inline-block;
+    color: var(--vanilla);
+}
+
+.checkbox + label::before {
+    content: "";
+    position: absolute;
+    outline: 2px solid;
+    width: 10px;
+    height: 10px;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+
+.checkbox:checked + label::after {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translateX(1px) translateY(-9px) scale(1.5);
+}
+
+button {
+    color: whitesmoke;
+    background-color: var(--indian-red);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 150px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: color-mix(in srgb, var(--indian-red), black 20%);
+}
+
+button:active {
+    background-color: color-mix(in srgb, var(--indian-red), black 30%);
+}
+
+#stringDisplay {
+    color: white;
+    background-color: color-mix(in srgb, var(--gunmetal) 80%, black 20%);
+    padding: 5px;
+    border-radius: 5px;
+    overflow: auto;
+}
